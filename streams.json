@@ -2,6 +2,12 @@
   "live": null,
   "recent": [
     {
+      "title": "[DROPS] 🚨 STILL CHAPTER 3 🌆 - ITS M*NDAY AGAIN OMG🍹WE AINT RUSHING🌴  -  !patreon !wishlist !socials !driscord",
+      "startedAt": "2026-11-30T15:48:48Z",
+      "duration": 28880,
+      "url": "https://www.twitch.tv/videos/2945313219"
+    },
+    {
       "title": "[DROPS] 🚨 STILL CHAPTER 3 🌆 - I FORGOT WHAT DAY IT IS🍹WE AINT RUSHING🌴  -  !patreon !wishlist !socials !driscord",
       "startedAt": "2026-11-29T15:00:17Z",
       "duration": 11310,
@@ -18,16 +24,11 @@
       "startedAt": "2026-11-24T15:30:38Z",
       "duration": 28890,
       "url": "https://www.twitch.tv/videos/2939403659"
-    },
-    {
-      "title": "[DROPS] 🚨 CHAPTER 3 🌆 - HAPPY NEW WEEK🍹WE AINT RUSHING🌴  -  !patreon !wishlist !socials !driscord",
-      "startedAt": "2026-11-23T14:35:10Z",
-      "duration": 21330,
-      "url": "https://www.twitch.tv/videos/2938376898"
     }
   ],
   "usualTime": "afternoons",
   "startTimes": [
+    "2026-11-30T15:48:48Z",
     "2026-11-29T15:00:17Z",
     "2026-11-26T16:39:04Z",
     "2026-11-24T15:30:38Z",
@@ -83,10 +84,17 @@
   ],
   "clips": [
     {
+      "title": "[DROPS] 🚨 STILL CHAPTER 3 🌆 - ITS M*NDAY AGAIN OMG🍹WE AINT RUSHING🌴  -  !patreon !wishlist !socials !driscord",
+      "url": "https://www.twitch.tv/duckiedoll/clip/ImpartialAgreeableOkapiKreygasm-NpLuFLLSXSQQQdOW",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/89351559-cf26-49b9-a576-c25a677a5d30/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "viewCount": 18,
+      "createdAt": "2026-11-30T16:13:52Z"
+    },
+    {
       "title": "audrey",
       "url": "https://www.twitch.tv/duckiedoll/clip/AggressiveGiantLampImGlitch-QyzxOtZQCoDjyleY",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1354b3f3-5955-4940-99c0-fc4fab645f2d/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "viewCount": 53,
+      "viewCount": 60,
       "createdAt": "2026-11-29T18:03:01Z"
     },
     {
@@ -95,14 +103,7 @@
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5510e0a3-5809-47c3-9a24-993f3009caee/landscape/thumb/thumb-0000000000-480x272.jpg",
       "viewCount": 104,
       "createdAt": "2026-11-26T19:01:32Z"
-    },
-    {
-      "title": "You have to do what?!",
-      "url": "https://www.twitch.tv/duckiedoll/clip/LovelyScaryAsparagusKevinTurtle-x03cNLoOSO3vi7_F",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/616dc4a1-fa2c-4a44-aea6-08d607c083d9/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "viewCount": 23,
-      "createdAt": "2026-11-24T21:02:59Z"
     }
   ],
-  "updatedAt": "2026-11-30T14:33:37.427Z"
+  "updatedAt": "2026-12-01T05:00:28.811Z"
 }
