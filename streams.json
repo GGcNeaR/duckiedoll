@@ -2,6 +2,12 @@
   "live": null,
   "recent": [
     {
+      "title": "PSYDUCK IS BACK TO QUACK 🌆 - CHATTING; GTA6🍹WE AINT RUSHING🌴  -  !patreon !wishlist !socials !driscord",
+      "startedAt": "2026-12-11T17:00:55Z",
+      "duration": 16970,
+      "url": "https://www.twitch.tv/videos/2955744248"
+    },
+    {
       "title": "[DROPS] hello, long time no see 🚨CONTINUING 🌆 - LONG DUCK SHORT STREAM🍹WE AINT RUSHING🌴  -  !patreon !wishlist !socials !driscord",
       "startedAt": "2026-12-08T15:10:55Z",
       "duration": 34350,
@@ -18,16 +24,11 @@
       "startedAt": "2026-11-30T15:48:48Z",
       "duration": 28880,
       "url": "https://www.twitch.tv/videos/2945313219"
-    },
-    {
-      "title": "[DROPS] 🚨 STILL CHAPTER 3 🌆 - I FORGOT WHAT DAY IT IS🍹WE AINT RUSHING🌴  -  !patreon !wishlist !socials !driscord",
-      "startedAt": "2026-11-29T15:00:17Z",
-      "duration": 11310,
-      "url": "https://www.twitch.tv/videos/2944353391"
     }
   ],
   "usualTime": "afternoons",
   "startTimes": [
+    "2026-12-11T17:00:55Z",
     "2026-12-08T15:10:55Z",
     "2026-12-01T14:41:41Z",
     "2026-11-30T15:48:48Z",
@@ -86,26 +87,26 @@
   ],
   "clips": [
     {
+      "title": "lucia, noooo",
+      "url": "https://www.twitch.tv/duckiedoll/clip/FunCredulousHamburgerAllenHuhu-mBGSbgRomUCfM9mH",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/90124b64-1b3c-4c84-a304-2fc0d8988ceb/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "viewCount": 21,
+      "createdAt": "2026-12-11T18:55:54Z"
+    },
+    {
+      "title": "bigger what?",
+      "url": "https://www.twitch.tv/duckiedoll/clip/ToughClearPassionfruitKAPOW-gV86ihiYCLSMPJWx",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1a674641-c302-4f46-8d85-43069974a693/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "viewCount": 21,
+      "createdAt": "2026-12-08T22:06:59Z"
+    },
+    {
       "title": "How did u wot?!",
       "url": "https://www.twitch.tv/duckiedoll/clip/SavoryRockyMetalHoneyBadger-_1EgJXPNXsuqU0MH",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0059c598-5ae8-43cc-b12a-fb07db73ffc1/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "viewCount": 89,
+      "viewCount": 96,
       "createdAt": "2026-12-08T19:11:53Z"
-    },
-    {
-      "title": "FAIL",
-      "url": "https://www.twitch.tv/duckiedoll/clip/SpinelessEnticingCasetteOSsloth-E6e-KvKzqMGw_zNJ",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/14be72b4-1705-4a4e-8998-99183031eacb/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "viewCount": 24,
-      "createdAt": "2026-12-08T18:22:59Z"
-    },
-    {
-      "title": "Not a real gamer confirmed",
-      "url": "https://www.twitch.tv/duckiedoll/clip/SparklyCheerfulTrayPhilosoraptor-rvSd2PEVdjcTYOgh",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9d162365-17d6-4829-a658-391be549915e/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "viewCount": 36,
-      "createdAt": "2026-12-01T16:08:44Z"
     }
   ],
-  "updatedAt": "2026-12-11T10:11:07.684Z"
+  "updatedAt": "2026-12-12T03:26:59.840Z"
 }
