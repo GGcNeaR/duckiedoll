@@ -2,6 +2,12 @@
   "live": null,
   "recent": [
     {
+      "title": "LONG TIME NO STREAM T . T i blame tangerines 🌆 - CHATTING; GTA6🍹WE AINT RUSHING🌴  -  !patreon !wishlist !socials !driscord",
+      "startedAt": "2026-12-14T15:11:41Z",
+      "duration": 16731,
+      "url": "https://www.twitch.tv/videos/2958591348"
+    },
+    {
       "title": "PSYDUCK IS BACK TO QUACK 🌆 - CHATTING; GTA6🍹WE AINT RUSHING🌴  -  !patreon !wishlist !socials !driscord",
       "startedAt": "2026-12-11T17:00:55Z",
       "duration": 16970,
@@ -18,16 +24,11 @@
       "startedAt": "2026-12-01T14:41:41Z",
       "duration": 24030,
       "url": "https://www.twitch.tv/videos/2946178570"
-    },
-    {
-      "title": "[DROPS] 🚨 STILL CHAPTER 3 🌆 - ITS M*NDAY AGAIN OMG🍹WE AINT RUSHING🌴  -  !patreon !wishlist !socials !driscord",
-      "startedAt": "2026-11-30T15:48:48Z",
-      "duration": 28880,
-      "url": "https://www.twitch.tv/videos/2945313219"
     }
   ],
   "usualTime": "afternoons",
   "startTimes": [
+    "2026-12-14T15:11:41Z",
     "2026-12-11T17:00:55Z",
     "2026-12-08T15:10:55Z",
     "2026-12-01T14:41:41Z",
@@ -87,26 +88,26 @@
   ],
   "clips": [
     {
+      "title": "random sounds",
+      "url": "https://www.twitch.tv/duckiedoll/clip/HorribleAnimatedTermiteBuddhaBar-aC1bZgiMniyBodGJ",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/543a3a75-1db0-46db-8559-c0fa4490bbe4/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "viewCount": 27,
+      "createdAt": "2026-12-14T17:07:05Z"
+    },
+    {
       "title": "lucia, noooo",
       "url": "https://www.twitch.tv/duckiedoll/clip/FunCredulousHamburgerAllenHuhu-mBGSbgRomUCfM9mH",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/90124b64-1b3c-4c84-a304-2fc0d8988ceb/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "viewCount": 52,
+      "viewCount": 57,
       "createdAt": "2026-12-11T18:55:54Z"
     },
     {
-      "title": "bigger what?",
-      "url": "https://www.twitch.tv/duckiedoll/clip/ToughClearPassionfruitKAPOW-gV86ihiYCLSMPJWx",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1a674641-c302-4f46-8d85-43069974a693/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "viewCount": 27,
-      "createdAt": "2026-12-08T22:06:59Z"
-    },
-    {
-      "title": "Common family friendly stream moment",
-      "url": "https://www.twitch.tv/duckiedoll/clip/AmericanDrabRaccoonCmonBruh-Jw2sw4voE3eUPcOv",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d55aba1c-3e3c-405c-aeba-8056a91598b1/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "viewCount": 20,
-      "createdAt": "2026-12-08T22:01:00Z"
+      "title": "mhmmmmmmmm",
+      "url": "https://www.twitch.tv/duckiedoll/clip/CuriousSmokyShingleStinkyCheese-EfaU6m6KKhxLyhgX",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0eb63eea-eec9-49a4-bf3e-96c20744ae64/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "viewCount": 22,
+      "createdAt": "2026-12-09T00:21:50Z"
     }
   ],
-  "updatedAt": "2026-12-14T10:48:54.131Z"
+  "updatedAt": "2026-12-15T08:02:10.560Z"
 }
