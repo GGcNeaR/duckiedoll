@@ -2,6 +2,12 @@
   "live": null,
   "recent": [
     {
+      "title": "SHORT STREAM LONG DUCK 🌆 - CHATTING🍹  -  !patreon !wishlist !socials !driscord",
+      "startedAt": "2026-12-15T16:10:10Z",
+      "duration": 7740,
+      "url": "https://www.twitch.tv/videos/2959527026"
+    },
+    {
       "title": "LONG TIME NO STREAM T . T i blame tangerines 🌆 - CHATTING; GTA6🍹WE AINT RUSHING🌴  -  !patreon !wishlist !socials !driscord",
       "startedAt": "2026-12-14T15:11:41Z",
       "duration": 16731,
@@ -18,16 +24,11 @@
       "startedAt": "2026-12-08T15:10:55Z",
       "duration": 34350,
       "url": "https://www.twitch.tv/videos/2952922725"
-    },
-    {
-      "title": "[DROPS] 🚨CONTINUING 🌆 - LONG DUCK SHORT STREAM🍹WE AINT RUSHING🌴  -  !patreon !wishlist !socials !driscord",
-      "startedAt": "2026-12-01T14:41:41Z",
-      "duration": 24030,
-      "url": "https://www.twitch.tv/videos/2946178570"
     }
   ],
   "usualTime": "afternoons",
   "startTimes": [
+    "2026-12-15T16:10:10Z",
     "2026-12-14T15:11:41Z",
     "2026-12-11T17:00:55Z",
     "2026-12-08T15:10:55Z",
@@ -88,26 +89,26 @@
   ],
   "clips": [
     {
+      "title": "She wonder how cool she can be a grandma till reality hit..",
+      "url": "https://www.twitch.tv/duckiedoll/clip/GracefulFlaccidBisonBibleThump-f6uufnYxNc1fmxQc",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/087b2370-05ef-4c4d-9252-ce2c7380eb6b/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "viewCount": 52,
+      "createdAt": "2026-12-15T18:16:57Z"
+    },
+    {
       "title": "random sounds",
       "url": "https://www.twitch.tv/duckiedoll/clip/HorribleAnimatedTermiteBuddhaBar-aC1bZgiMniyBodGJ",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/543a3a75-1db0-46db-8559-c0fa4490bbe4/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "viewCount": 27,
+      "viewCount": 34,
       "createdAt": "2026-12-14T17:07:05Z"
     },
     {
-      "title": "lucia, noooo",
-      "url": "https://www.twitch.tv/duckiedoll/clip/FunCredulousHamburgerAllenHuhu-mBGSbgRomUCfM9mH",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/90124b64-1b3c-4c84-a304-2fc0d8988ceb/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "viewCount": 57,
-      "createdAt": "2026-12-11T18:55:54Z"
-    },
-    {
-      "title": "mhmmmmmmmm",
-      "url": "https://www.twitch.tv/duckiedoll/clip/CuriousSmokyShingleStinkyCheese-EfaU6m6KKhxLyhgX",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0eb63eea-eec9-49a4-bf3e-96c20744ae64/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "viewCount": 22,
-      "createdAt": "2026-12-09T00:21:50Z"
+      "title": "The NPC said WHAT?!",
+      "url": "https://www.twitch.tv/duckiedoll/clip/ShyNurturingShrewDAESuppy-YoKvYcko6g0j_AJL",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/16faf030-a59d-4fa1-a390-0bbd190c2712/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "viewCount": 23,
+      "createdAt": "2026-12-11T20:29:49Z"
     }
   ],
-  "updatedAt": "2026-12-15T08:02:10.560Z"
+  "updatedAt": "2026-12-16T03:40:33.556Z"
 }
