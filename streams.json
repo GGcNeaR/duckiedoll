@@ -1,5 +1,9 @@
 {
-  "live": null,
+  "live": {
+    "title": "hello...   -  !patreon !wishlist !socials !driscord",
+    "startedAt": "2026-12-21T16:01:08Z",
+    "viewerCount": 161
+  },
   "recent": [
     {
       "title": "SHORT STREAM LONG DUCK 🌆 - CHATTING🍹  -  !patreon !wishlist !socials !driscord",
@@ -28,6 +32,7 @@
   ],
   "usualTime": "afternoons",
   "startTimes": [
+    "2026-12-21T16:01:08Z",
     "2026-12-15T16:10:10Z",
     "2026-12-14T15:11:41Z",
     "2026-12-11T17:00:55Z",
@@ -92,23 +97,23 @@
       "title": "Cheese and Macaroni",
       "url": "https://www.twitch.tv/duckiedoll/clip/BashfulFilthyTomatoPeteZaroll-hW_VSFy9WfXpgMKq",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/97b46380-d6c8-4d1d-9f1d-57024bac38e0/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "viewCount": 29,
+      "viewCount": 30,
       "createdAt": "2026-12-15T18:18:58Z"
     },
     {
       "title": "She wonder how cool she can be a grandma till reality hit..",
       "url": "https://www.twitch.tv/duckiedoll/clip/GracefulFlaccidBisonBibleThump-f6uufnYxNc1fmxQc",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/087b2370-05ef-4c4d-9252-ce2c7380eb6b/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "viewCount": 87,
+      "viewCount": 88,
       "createdAt": "2026-12-15T18:16:57Z"
     },
     {
       "title": "random sounds",
       "url": "https://www.twitch.tv/duckiedoll/clip/HorribleAnimatedTermiteBuddhaBar-aC1bZgiMniyBodGJ",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/543a3a75-1db0-46db-8559-c0fa4490bbe4/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "viewCount": 41,
+      "viewCount": 42,
       "createdAt": "2026-12-14T17:07:05Z"
     }
   ],
-  "updatedAt": "2026-12-21T07:51:34.716Z"
+  "updatedAt": "2026-12-21T17:30:31.104Z"
 }
