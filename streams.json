@@ -2,6 +2,12 @@
   "live": null,
   "recent": [
     {
+      "title": "Merry Christams -  !patreon !wishlist !socials !driscord",
+      "startedAt": "2026-12-25T18:02:09Z",
+      "duration": 5280,
+      "url": "https://www.twitch.tv/videos/2968607355"
+    },
+    {
       "title": "Have a Holly Jolly Christmas xoxo -  !patreon !wishlist !socials !driscord",
       "startedAt": "2026-12-23T16:05:35Z",
       "duration": 10630,
@@ -18,16 +24,11 @@
       "startedAt": "2026-12-15T16:10:10Z",
       "duration": 7740,
       "url": "https://www.twitch.tv/videos/2959527026"
-    },
-    {
-      "title": "LONG TIME NO STREAM T . T i blame tangerines 🌆 - CHATTING; GTA6🍹WE AINT RUSHING🌴  -  !patreon !wishlist !socials !driscord",
-      "startedAt": "2026-12-14T15:11:41Z",
-      "duration": 16731,
-      "url": "https://www.twitch.tv/videos/2958591348"
     }
   ],
   "usualTime": "afternoons",
   "startTimes": [
+    "2026-12-25T18:02:09Z",
     "2026-12-23T16:05:35Z",
     "2026-12-21T16:01:08Z",
     "2026-12-15T16:10:10Z",
@@ -86,31 +87,30 @@
     "2026-09-07T14:34:13Z",
     "2026-09-01T14:21:21Z",
     "2026-08-31T14:19:50Z",
-    "2026-08-30T14:11:51Z",
-    "2026-08-28T14:06:51Z"
+    "2026-08-30T14:11:51Z"
   ],
   "clips": [
+    {
+      "title": "Roses are red poem : Christmas Edition",
+      "url": "https://www.twitch.tv/duckiedoll/clip/VivaciousDignifiedWombatRitzMitz--idGl07-6kxmR457",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3c0311bd-81dd-4fe5-8683-1c17b8dc35b2/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "viewCount": 30,
+      "createdAt": "2026-12-25T18:18:51Z"
+    },
     {
       "title": "zaa",
       "url": "https://www.twitch.tv/duckiedoll/clip/IcySeductiveStarChocolateRain-FHoZHPQnhdsdbslb",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f35b513f-9aa9-42e6-8bae-274d85793475/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "viewCount": 26,
+      "viewCount": 27,
       "createdAt": "2026-12-24T03:05:17Z"
     },
     {
       "title": "The writer of the Bible",
       "url": "https://www.twitch.tv/duckiedoll/clip/PuzzledCleverGrouseRedCoat-RmEfGzSiz--K6xMm",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/408946c9-1556-4751-9bfd-3555a456e752/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "viewCount": 104,
+      "viewCount": 105,
       "createdAt": "2026-12-21T18:34:29Z"
-    },
-    {
-      "title": "Cheese and Macaroni",
-      "url": "https://www.twitch.tv/duckiedoll/clip/BashfulFilthyTomatoPeteZaroll-hW_VSFy9WfXpgMKq",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/97b46380-d6c8-4d1d-9f1d-57024bac38e0/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "viewCount": 45,
-      "createdAt": "2026-12-15T18:18:58Z"
     }
   ],
-  "updatedAt": "2026-12-25T15:46:57.745Z"
+  "updatedAt": "2026-12-25T20:55:43.075Z"
 }
