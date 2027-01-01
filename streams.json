@@ -2,6 +2,12 @@
   "live": null,
   "recent": [
     {
+      "title": "HAPPY NEW YEAR my lovely Quacks!  !survachka",
+      "startedAt": "2027-01-01T16:00:38Z",
+      "duration": 7760,
+      "url": "https://www.twitch.tv/videos/2974985688"
+    },
+    {
       "title": "another M*nday Merry, but not so Christams -  !patreon !wishlist !socials !driscord",
       "startedAt": "2026-12-28T17:00:31Z",
       "duration": 6310,
@@ -18,16 +24,11 @@
       "startedAt": "2026-12-23T16:05:35Z",
       "duration": 10630,
       "url": "https://www.twitch.tv/videos/2966839247"
-    },
-    {
-      "title": "hello...   -  !patreon !wishlist !socials !driscord",
-      "startedAt": "2026-12-21T16:01:08Z",
-      "duration": 8920,
-      "url": "https://www.twitch.tv/videos/2964993273"
     }
   ],
   "usualTime": "afternoons",
   "startTimes": [
+    "2027-01-01T16:00:38Z",
     "2026-12-28T17:00:31Z",
     "2026-12-25T18:02:09Z",
     "2026-12-23T16:05:35Z",
@@ -86,31 +87,30 @@
     "2026-09-13T14:02:15Z",
     "2026-09-08T15:00:14Z",
     "2026-09-07T14:34:13Z",
-    "2026-09-01T14:21:21Z",
-    "2026-08-31T14:19:50Z"
+    "2026-09-01T14:21:21Z"
   ],
   "clips": [
     {
       "title": "duckiedoll live 🥰😍❤️🥰😍❤️",
       "url": "https://www.twitch.tv/duckiedoll/clip/PlumpMotionlessBobaKippa-KMouG8KclsBkyvTM",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a4451602-2bb9-48db-9183-abd6dbb3c57d/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "viewCount": 47,
+      "viewCount": 48,
       "createdAt": "2026-12-28T17:28:34Z"
     },
     {
       "title": "Tickle Tickle",
       "url": "https://www.twitch.tv/duckiedoll/clip/BlueBigBananaSoBayed-NvO3z8kOa0GxXtC8",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/78bcac1b-066f-40e8-ab54-16c3168d100c/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "viewCount": 127,
+      "viewCount": 133,
       "createdAt": "2026-12-28T17:17:04Z"
     },
     {
       "title": "my 🐔 is diffrent than yours 🐔",
       "url": "https://www.twitch.tv/duckiedoll/clip/PuzzledInventivePelicanGivePLZ-JJaK0fNi46HlYZaq",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/83f495b3-221a-4a7f-9bcf-1266d9d966f7/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "viewCount": 54,
+      "viewCount": 58,
       "createdAt": "2026-12-25T19:34:23Z"
     }
   ],
-  "updatedAt": "2027-01-01T10:55:42.951Z"
+  "updatedAt": "2027-01-01T18:42:55.051Z"
 }
